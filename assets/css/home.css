@@ -1,0 +1,171 @@
+.site-wrapper{
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    height: 100%;
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    position: sticky;
+    top: 0;
+    right: 0;
+    background-color: #fff;
+    box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.3);
+    padding: 1rem;
+    border-bottom-left-radius: 3px;
+    border-bottom-right-radius: 3px;
+    z-index: 1;
+}
+.main-header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .brand-logo a h2{
+        color: #5151fd;
+
+
+        span{
+            color: red;
+            font-size: 2.8rem;
+        }
+    }
+}
+
+.main-header nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+
+    li i{
+        cursor: pointer;
+        color: #443f3f;
+    }
+}
+
+.semi-header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+    #community, #post{
+        background-color: transparent;
+        color: #443f3f;
+        width: 45%;
+        text-align: center;
+        padding: 0.5rem 0.6rem;
+        border-radius: 30px;
+        font-weight: 700;
+        border: 1px solid #ccc;
+    }
+
+    #post{
+        background-color: #fff;
+        color: black;
+        border: none;
+    }
+}
+main{
+    margin: 0.5rem auto;
+    width: 100%;
+}
+
+.post-container{
+    width: 100%;
+    background-color: #cccccc27;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 0.7rem;
+
+}
+.user-profile-follow{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+
+        .user-profile{
+            display: flex;
+            justify-items: center;
+            align-items: center;
+            gap: 1rem;
+
+            img{
+                width: 30px;
+                height: 30px;
+                border-radius: 50%;
+            }
+
+            .username-time{
+                
+                p{
+                    font-size: 1.3rem;
+                }
+
+                span{
+                    font-size: 1.3rem;
+                    opacity: 0.7;
+                }
+            }
+        }
+
+
+        .follow{
+            button{
+                padding: 0.5rem 0.7rem;
+                outline: none;
+                border: none;
+                background-color: #5151fd;
+                color: #fff;
+                font-size: 1.3rem;
+                border-radius: 20px;
+                font-weight: 600;
+                cursor: pointer;
+            }
+        }
+}
+
+.post-text{
+    width: 100%;
+    margin: 0.5rem auto;
+    p{
+        font-size: 1.3rem;
+    }
+}
+
+.post-image{
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+
+    img{
+        width: 100%;
+        object-fit: cover;
+    }
+}
+footer{
+    width: 100%;
+    position: sticky;
+    bottom: 0;
+    background-color: #fff;
+    box-shadow: 0px -5px 5px rgba(0, 0, 0, 0.3);
+    padding: 1rem;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    i{
+        font-size: 2rem;
+        cursor: pointer;
+    }
+}
