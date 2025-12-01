@@ -31,19 +31,34 @@ formEl.addEventListener("submit", function(e){
     e.preventDefault();
     emailValue = email.value;
     passwordValue = password.value;
-
-    dataemail = data.map((x)=>x.dataemail)
-    passwordValue = data.map((x)=>x.passwordValue)
     
+    // Check for empty fields first
     if(emailValue === "" || passwordValue === ""){
-        alert("please enter login details")
+        alert("Please enter login details");
+        return; // Stop execution if fields are empty
     }
-    else if(emailValue != dataemail && passwordValue != passwordValue){
-        alert("incorrect login")
+
+    // Ensure data is not null/empty before attempting to check credentials
+    if (!data || data.length === 0) {
+        alert("No registered users found. Please register first.");
+        return;
     }
-    else{
-        window.location.href = "home.html"
-        
+
+    // **CORRECTED LOGIN LOGIC**
+    // Use Array.prototype.find() to search for an object in the 'data' array
+    // that matches BOTH the entered email AND the entered password.
+    const userFound = data.find((user) => {
+        // 'user' is an object from the 'data' array, 
+        // e.g., {dataemail: "test@example.com", datapassword: "123"}
+        return user.dataemail === emailValue && user.datapassword === passwordValue;
+    });
+
+    if(userFound){
+        // Credentials matched a user in the stored data
+        window.location.href = "home.html";
+    } 
+    else {
+        // No matching user was found
+        alert("Incorrect login details. Please check your email and password.");
     }
-    
-})
+});
